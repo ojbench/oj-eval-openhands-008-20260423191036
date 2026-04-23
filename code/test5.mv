@@ -1,0 +1,8 @@
+# Test multiple outputs
+A<51
+O<A
+A<52
+O<A
+A<53
+O<A
+Z<1

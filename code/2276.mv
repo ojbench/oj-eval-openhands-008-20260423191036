@@ -1,0 +1,31 @@
+# Hello World!
+# Output: Hello World!
+
+# Set up ASCII codes for "Hello World!"
+A<72   # H
+O<A
+A<101  # e
+O<A
+A<108  # l
+O<A
+A<108  # l
+O<A
+A<111  # o
+O<A
+A<32   # space
+O<A
+A<87   # W
+O<A
+A<111  # o
+O<A
+A<114  # r
+O<A
+A<108  # l
+O<A
+A<100  # d
+O<A
+A<33   # !
+O<A
+
+# Halt the program
+Z<1

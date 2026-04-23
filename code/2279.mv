@@ -1,0 +1,17 @@
+# echo - output all input characters
+# Read characters until input is 0, then halt
+
+# Set mem[0] to 1 (halt flag)
+[0]<1
+
+# Read input into A
+A<I
+
+# Output A (this happens before we check for halt)
+O<A
+
+# Check if A == 0 by loading mem[A] into Z
+# If mem[A] == 1, this will halt
+Z<[A]
+
+# This will loop back to the beginning

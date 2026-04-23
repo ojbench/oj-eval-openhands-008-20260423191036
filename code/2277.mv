@@ -1,0 +1,25 @@
+# if else - compare two characters
+# Read two characters and output '1' if same, '0' if different
+
+# Initialize mem[0] to 48 ('0')
+[0]<48
+
+# Initialize mem[1] to 49 ('1')
+[1]<49
+
+# Read inputs
+A<I
+B<I
+
+# Strategy: Use mem[A] as a flag
+# Set mem[A] to 1
+[A]<1
+
+# Check if mem[B] is 1 (which means A == B)
+D<[B]
+
+# Output mem[D] (which is either mem[0]='0' or mem[1]='1')
+O<[D]
+
+# Halt
+Z<1
